@@ -97,7 +97,7 @@ public class DIPPractice {
          */
 
         // UNCOMMENT CODE DI BAWAH SETELAH REFACTORING SELESAI
-        /*
+
         System.out.println("--- Setup 1: Stripe Payment Gateway ---");
         // Create concrete implementations (low-level modules)
         CardValidator cardValidator = new LuhnCardValidator();
@@ -135,9 +135,6 @@ public class DIPPractice {
 
         paypalPaymentService.processPayment("4532-9876-5432-1098", 250000.0, "buyer@example.com");
 
-        System.out.println("\n" + "=".repeat(70));
-        System.out.println("\n--- Setup 3: Testing with Mock (for Unit Testing) ---");
-
         // Untuk unit testing, bisa inject mock objects
         // PaymentService mockService = new PaymentService(
         //     new MockCardValidator(),
@@ -155,7 +152,7 @@ public class DIPPractice {
         System.out.println("✓ Reusable - PaymentService bisa digunakan dengan berbagai implementasi");
         System.out.println("✓ Follow DIP - High-level module depend on abstractions");
         System.out.println("✓ Open for extension - Mudah tambah payment gateway baru");
-        */
+
 
         /*
          * EKSPEKTASI OUTPUT:
